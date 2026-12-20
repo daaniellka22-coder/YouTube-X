@@ -1,26 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
+    <!-- YouTube X - Bottom Navigation -->
 
     <org.schabi.newpipe.views.ScrollableTabLayout
         android:id="@+id/main_tab_layout"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_alignParentTop="true"
-        android:background="?attr/colorPrimary"
-        app:tabRippleColor="@color/white"
-        app:tabIconTint="@color/white"
-        app:tabIndicatorColor="@color/white"
+        android:layout_height="64dp"
+        android:layout_alignParentBottom="true"
+        android:background="#101018"
+        android:elevation="8dp"
+        app:tabRippleColor="#40A855F7"
+        app:tabIconTint="#FFFFFF"
+        app:tabTextColor="#B4B4CC"
+        app:tabSelectedTextColor="#FF3366"
+        app:tabIndicatorColor="#FF3366"
+        app:tabIndicatorHeight="3dp"
+        app:tabIndicatorGravity="top"
         app:tabGravity="fill"
         app:tabMinWidth="60dp" />
+
+    <!-- Main content -->
 
     <androidx.viewpager.widget.ViewPager
         android:id="@+id/pager"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layout_below="@id/main_tab_layout" />
+        android:layout_above="@id/main_tab_layout" />
 
 </RelativeLayout>
