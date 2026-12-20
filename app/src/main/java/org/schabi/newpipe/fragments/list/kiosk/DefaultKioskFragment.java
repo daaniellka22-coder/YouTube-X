@@ -7,7 +7,6 @@ import org.schabi.newpipe.error.UserAction;
 import org.schabi.newpipe.extractor.NewPipe;
 import org.schabi.newpipe.extractor.exceptions.ExtractionException;
 import org.schabi.newpipe.extractor.kiosk.KioskList;
-import org.schabi.newpipe.util.KioskTranslator;
 import org.schabi.newpipe.util.ServiceHelper;
 
 public class DefaultKioskFragment extends KioskFragment {
@@ -42,7 +41,7 @@ public class DefaultKioskFragment extends KioskFragment {
             kioskId = kioskList.getDefaultKioskId();
             url = kioskList.getListLinkHandlerFactoryByType(kioskId).fromId(kioskId).getUrl();
 
-            kioskTranslatedName = KioskTranslator.getTranslatedKioskName(kioskId, requireContext());
+            kioskTranslatedName = "Главная";
             name = kioskTranslatedName;
 
             currentInfo = null;
