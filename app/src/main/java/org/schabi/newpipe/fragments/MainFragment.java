@@ -86,13 +86,9 @@ public class MainFragment extends BaseFragment implements TabLayout.OnTabSelecte
             }
         });
 
-        prefs = PreferenceManager.getDefaultSharedPreferences(requireContext());
-        youtubeRestrictedModeEnabledKey = getString(R.string.youtube_restricted_mode_enabled);
-        youtubeRestrictedModeEnabled = prefs.getBoolean(youtubeRestrictedModeEnabledKey, false);
-        mainTabsPositionKey = getString(R.string.main_tabs_position_key);
-        mainTabsPositionBottom = prefs.getBoolean(mainTabsPositionKey, false);
+    mainTabsPositionKey = getString(R.string.main_tabs_position_key);
+mainTabsPositionBottom = prefs.getBoolean(mainTabsPositionKey, true);
     }
-
     @Override
     public View onCreateView(@NonNull final LayoutInflater inflater,
                              @Nullable final ViewGroup container,
@@ -124,7 +120,7 @@ public class MainFragment extends BaseFragment implements TabLayout.OnTabSelecte
             setupTabs();
         }
 
-        final boolean newMainTabsPosition = prefs.getBoolean(mainTabsPositionKey, false);
+        final boolean newMainTabsPosition = prefs.getBoolean(mainTabsPositionKey, true );
         if (mainTabsPositionBottom != newMainTabsPosition) {
             mainTabsPositionBottom = newMainTabsPosition;
             updateTabLayoutPosition();
@@ -209,6 +205,7 @@ public class MainFragment extends BaseFragment implements TabLayout.OnTabSelecte
             if (tabToSet != null) {
                 final Tab tab = tabsList.get(i);
                 tabToSet.setIcon(tab.getTabIconRes(requireContext()));
+                tabToSet.setText(tab.getTabName(requireContext()));
                 tabToSet.setContentDescription(tab.getTabName(requireContext()));
             }
         }
@@ -251,9 +248,39 @@ public class MainFragment extends BaseFragment implements TabLayout.OnTabSelecte
         @ColorInt final int iconColor = bottom
                 ? ThemeHelper.resolveColorFromAttr(requireContext(), android.R.attr.colorAccent)
                 : Color.WHITE;
-        tabLayout.setTabRippleColor(ColorStateList.valueOf(iconColor).withAlpha(32));
-        tabLayout.setTabIconTint(ColorStateList.valueOf(iconColor));
-        tabLayout.setSelectedTabIndicatorColor(iconColor);
+        if (bottom) {
+    tabLayout.setBackgroundColor(Color.parseColor("#101018"));
+
+    final int activeColor = Color.parseColor("#FF3366");
+    final int inactiveColor = Color.parseColor("#B4B4CC");
+    final int rippleColor = Color.parseColor("#40A855F7");
+
+    final int[][] states = {
+            new int[]{android.R.attr.state_selected},
+            new int[]{}
+    };
+
+    final int[] colors = {
+            activeColor,
+            inactiveColor
+    };
+
+    final ColorStateList navigationColors =
+            new ColorStateList(states, colors);
+
+    tabLayout.setTabIconTint(navigationColors);
+    tabLayout.setTabTextColors(navigationColors);
+    tabLayout.setTabRippleColor(
+            ColorStateList.valueOf(rippleColor));
+    tabLayout.setSelectedTabIndicatorColor(activeColor);
+} else {
+    tabLayout.setTabRippleColor(
+            ColorStateList.valueOf(iconColor).withAlpha(32));
+    tabLayout.setTabIconTint(
+            ColorStateList.valueOf(iconColor));
+    tabLayout.setTabTextColors(iconColor, iconColor);
+    tabLayout.setSelectedTabIndicatorColor(iconColor);
+        }
     }
 
     @Override
