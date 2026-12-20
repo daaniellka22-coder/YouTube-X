@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Neon glow -->
+    <path
+        android:fillColor="#25A855F7"
+        android:pathData="M25,27 L45,27 L54,40 L63,27 L83,27 L65,54 L83,81 L63,81 L54,68 L45,81 L25,81 L43,54 Z"/>
+
+    <!-- Main X -->
+    <path
+        android:pathData="M29,30 L44,30 L54,44 L64,30 L79,30 L62,54 L79,78 L64,78 L54,64 L44,78 L29,78 L46,54 Z">
+
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="32"
+                android:startY="30"
+                android:endX="76"
+                android:endY="78">
+
+                <item
+                    android:offset="0"
+                    android:color="#FF1744"/>
+
+                <item
+                    android:offset="0.5"
+                    android:color="#FF3366"/>
+
+                <item
+                    android:offset="1"
+                    android:color="#A855F7"/>
+
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Highlight -->
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M29,30 L44,30 L46,33 L31,33 Z"/>
+
+    <!-- Central dark shape -->
+    <path
+        android:fillColor="#101018"
+        android:pathData="M54,42 A12,12 0,1 1,54,66 A12,12 0,1 1,54,42 Z"/>
+
+    <!-- Play symbol -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,47 L61,54 L50,61 Z"/>
+
+    <!-- Bottom reflection -->
+    <path
+        android:fillColor="#30FFFFFF"
+        android:pathData="M64,75 L77,75 L79,78 L64,78 Z"/>
+
+</vector>
