@@ -1,87 +1,106 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
+    <!-- YouTube X - Midnight Neon -->
+
     <color name="contrastColor">@color/black</color>
     <color name="defaultIconTint">@color/black</color>
 
-    <color name="ic_launcher_background">#CD201F</color>
+    <!-- Launcher -->
+    <color name="ic_launcher_background">#0D0D18</color>
 
-    <color name="placeholder_background">#999999</color>
-    <color name="placeholder_foreground">#6C6C6C</color>
+    <!-- Loading placeholders -->
+    <color name="placeholder_background">#1C1C2B</color>
+    <color name="placeholder_foreground">#34344A</color>
 
-    <!-- Light Theme -->
-    <color name="light_background_color">#EEEEEE</color>
-    <color name="light_dialog_background_color">#EEEEEE</color>
-    <color name="light_settings_accent_color">#e53935</color>
-    <color name="light_separator_color">#32000000</color>
-    <color name="light_ripple_color">#48868686</color>
-    <color name="light_selected_color">#2a868686</color>
-    <color name="light_contrast_background_color">#1fa6a6a6</color>
-    <color name="light_shadow_start_color">#5a000000</color>
-    <color name="light_license_background_color">#ffffff</color>
-    <color name="light_license_text_color">#212121</color>
-    <color name="light_card_item_background_color">#F8F8F8</color>
-    <color name="light_card_item_contrast_color">#E9E9E9</color>
-    <color name="light_border_color">#33000000</color>
+    <!-- Light Theme - Crystal -->
+    <color name="light_background_color">#F5F5FC</color>
+    <color name="light_dialog_background_color">#FFFFFF</color>
+    <color name="light_settings_accent_color">#D81B50</color>
+    <color name="light_separator_color">#18000000</color>
+    <color name="light_ripple_color">#308B5CF6</color>
+    <color name="light_selected_color">#208B5CF6</color>
+    <color name="light_contrast_background_color">#148B5CF6</color>
+    <color name="light_shadow_start_color">#35000000</color>
+    <color name="light_license_background_color">#FFFFFF</color>
+    <color name="light_license_text_color">#171725</color>
+    <color name="light_card_item_background_color">#FFFFFF</color>
+    <color name="light_card_item_contrast_color">#EDEDF7</color>
+    <color name="light_border_color">#20000000</color>
 
-    <!-- Dark Theme -->
-    <color name="dark_background_color">#222222</color>
-    <color name="dark_dialog_background_color">#424242</color>
-    <color name="dark_settings_accent_color">#ff5252</color>
-    <color name="dark_separator_color">#0affffff</color>
-    <color name="dark_ripple_color">#48ffffff</color>
-    <color name="dark_selected_color">#2affffff</color>
-    <color name="dark_contrast_background_color">#1f717171</color>
-    <color name="dark_shadow_start_color">#82000000</color>
-    <color name="dark_license_background_color">#424242</color>
-    <color name="dark_license_text_color">#ffffff</color>
-    <color name="dark_queue_background_color">#af000000</color>
-    <color name="dark_card_item_background_color">#313131</color>
-    <color name="dark_card_item_contrast_color">#474747</color>
-    <color name="dark_border_color">#33FFFFFF</color>
+    <!-- Dark Theme - Midnight Neon -->
+    <color name="dark_background_color">#08080C</color>
+    <color name="dark_dialog_background_color">#191925</color>
+    <color name="dark_settings_accent_color">#FF3366</color>
+    <color name="dark_separator_color">#242434</color>
+    <color name="dark_ripple_color">#40A855F7</color>
+    <color name="dark_selected_color">#30A855F7</color>
+    <color name="dark_contrast_background_color">#259D7AFF</color>
+    <color name="dark_shadow_start_color">#A0000000</color>
+    <color name="dark_license_background_color">#14141E</color>
+    <color name="dark_license_text_color">#F5F5FF</color>
+    <color name="dark_queue_background_color">#E608080C</color>
+    <color name="dark_card_item_background_color">#14141E</color>
+    <color name="dark_card_item_contrast_color">#202033</color>
+    <color name="dark_border_color">#38384D</color>
 
-    <!-- Black Theme -->
+    <!-- Black Theme - AMOLED -->
     <color name="black_background_color">#000000</color>
-    <color name="black_settings_accent_color">@color/dark_settings_accent_color</color>
-    <color name="black_separator_color">#1effffff</color>
-    <color name="black_contrast_background_color">#23454545</color>
-    <color name="black_card_item_background_color">#0F0F0F</color>
-    <color name="black_card_item_contrast_color">#202020</color>
-    <color name="black_border_color">#25FFFFFF</color>
+    <color name="black_settings_accent_color">#FF3366</color>
+    <color name="black_separator_color">#181822</color>
+    <color name="black_contrast_background_color">#249D7AFF</color>
+    <color name="black_card_item_background_color">#0C0C12</color>
+    <color name="black_card_item_contrast_color">#171724</color>
+    <color name="black_border_color">#252536</color>
 
-    <!-- Miscellaneous -->
+    <!-- Video player -->
     <color name="queue_background_color">@color/dark_queue_background_color</color>
-    <color name="drawer_header_font_color">#F2FFFFFF</color>
-    <color name="duration_background_color">#aa000000</color>
-    <color name="live_duration_background_color">#c8E53935</color>
-    <color name="playlist_stream_count_background_color">#e6000000</color>
-    <color name="duration_text_color">#EEFFFFFF</color>
-    <color name="video_overlay_color">#64000000</color>
+    <color name="drawer_header_font_color">#FFFFFFFF</color>
+    <color name="duration_background_color">#DE08080C</color>
+    <color name="live_duration_background_color">#F0D90040</color>
+    <color name="playlist_stream_count_background_color">#E610101A</color>
+    <color name="duration_text_color">#FFFFFFFF</color>
+    <color name="video_overlay_color">#78000000</color>
 
-    <color name="subscribe_text_color">#fff</color>
-    <color name="subscribed_background_color">#d6d6d6</color>
-    <color name="subscribed_text_color">#717171</color>
+    <!-- Subscription buttons -->
+    <color name="subscribe_text_color">#FFFFFF</color>
+    <color name="subscribed_background_color">#29293E</color>
+    <color name="subscribed_text_color">#E2D5FF</color>
 
+    <!-- Selection effects -->
     <color name="transparent_background_color">#00000000</color>
-    <color name="selected_background_color">#96717171</color>
+    <color name="selected_background_color">#509D7AFF</color>
 
     <!-- GigaGet theme -->
-    <color name="bluegray">#607D8B</color>
+    <color name="bluegray">#51517B</color>
 
-    <!-- GigaGet download Theme colors -->
-    <color name="audio_left_to_load_color">#555555</color>
-    <color name="audio_already_load_color">#000000</color>
-    <color name="video_left_to_load_color">#CD5656</color>
-    <color name="video_already_load_color">#BC211D</color>
-    <color name="subtitle_left_to_load_color">#008ea4</color>
-    <color name="subtitle_already_load_color">#005a71</color>
+    <!-- Download progress colors -->
+    <color name="audio_left_to_load_color">#59427A</color>
+    <color name="audio_already_load_color">#A855F7</color>
+    <color name="video_left_to_load_color">#802040</color>
+    <color name="video_already_load_color">#FF3366</color>
+    <color name="subtitle_left_to_load_color">#164D65</color>
+    <color name="subtitle_already_load_color">#38BDF8</color>
 
-    <!-- GigaGet Component colors -->
+    <!-- Components -->
     <color name="white">#FFFFFF</color>
-    <color name="white_secondary">#C9CACB</color>
+    <color name="white_secondary">#B4B4CC</color>
+    <color name="gray">#616171</color>
+    <color name="black">#000000</color>
 
-    <color name="gray">#616161</color>
-
-    <color name="black">#000</color>
+    <!-- YouTube X custom palette -->
+    <color name="ytx_primary">#FF3366</color>
+    <color name="ytx_secondary">#A855F7</color>
+    <color name="ytx_neon_blue">#38BDF8</color>
+    <color name="ytx_background">#08080C</color>
+    <color name="ytx_surface">#14141E</color>
+    <color name="ytx_surface_elevated">#1E1E30</color>
+    <color name="ytx_text_primary">#FFFFFF</color>
+    <color name="ytx_text_secondary">#B4B4CC</color>
+    <color name="ytx_gradient_start">#FF1744</color>
+    <color name="ytx_gradient_end">#A855F7</color>
+    <color name="ytx_success">#34D399</color>
+    <color name="ytx_warning">#FBBF24</color>
+    <color name="ytx_error">#FF4567</color>
 
 </resources>
