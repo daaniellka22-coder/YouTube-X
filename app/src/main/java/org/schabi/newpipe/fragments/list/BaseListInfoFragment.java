@@ -200,11 +200,18 @@ public abstract class BaseListInfoFragment<I extends InfoItem, L extends ListInf
     }
 
     @Override
+    /**
+     * YouTube X - Custom content filtering.
+     */
+    protected List<I> filterYtxItems(final List<I> items) {
+        return items;
+    }
     public void handleNextItems(final ListExtractor.InfoItemsPage<I> result) {
         super.handleNextItems(result);
 
         currentNextPage = result.getNextPage();
-        infoListAdapter.addInfoItemList(result.getItems());
+        final List<I> visibleItems = filterYtxItems(result.getItems());
+infoListAdapter.addInfoItemList(visibleItems);
 
         showListFooter(hasMoreItems());
 
@@ -231,8 +238,9 @@ public abstract class BaseListInfoFragment<I extends InfoItem, L extends ListInf
         setTitle(name);
 
         if (infoListAdapter.getItemsList().isEmpty()) {
-            if (!result.getRelatedItems().isEmpty()) {
-                infoListAdapter.addInfoItemList(result.getRelatedItems());
+            final List<I> visibleItems = filterYtxItems(result.getRelatedItems());
+if (!visibleItems.isEmpty()) {
+    infoListAdapter.addInfoItemList(visibleItems);
                 showListFooter(hasMoreItems());
             } else if (hasMoreItems()) {
                 loadMoreItems();
