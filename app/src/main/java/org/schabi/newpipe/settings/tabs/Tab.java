@@ -194,7 +194,7 @@ public abstract class Tab {
         public String getTabName(final Context context) {
             // TODO: find a better name for the blank tab (maybe "blank_tab") or replace it with
             //       context.getString(R.string.app_name);
-            return "NewPipe"; // context.getString(R.string.blank_page_summary);
+            return context.getString(R.string.app_name);
         }
 
         @DrawableRes
@@ -493,9 +493,7 @@ public abstract class Tab {
 
         @Override
         public String getTabName(final Context context) {
-            return KioskTranslator.getTranslatedKioskName(getDefaultKioskId(context), context);
-        }
-
+            return "Главная";
         @DrawableRes
         @Override
         public int getTabIconRes(final Context context) {
