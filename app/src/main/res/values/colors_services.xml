@@ -1,38 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- YouTube -->
-    <color name="light_youtube_primary_color">#e53935</color>
-    <color name="light_youtube_accent_color">#000000</color>
 
-    <color name="dark_youtube_primary_color">#992722</color>
+    <!-- YouTube X - Midnight Neon -->
+
+    <!-- YouTube -->
+    <color name="light_youtube_primary_color">#FFE5EE</color>
+    <color name="light_youtube_accent_color">#171725</color>
+
+    <color name="dark_youtube_primary_color">#101018</color>
     <color name="dark_youtube_accent_color">#FFFFFF</color>
 
     <!-- SoundCloud -->
-    <color name="light_soundcloud_primary_color">#f57c00</color>
-    <color name="light_soundcloud_accent_color">#000000</color>
+    <color name="light_soundcloud_primary_color">#FFD8B5</color>
+    <color name="light_soundcloud_accent_color">#23150C</color>
 
-    <color name="dark_soundcloud_primary_color">#a35300</color>
+    <color name="dark_soundcloud_primary_color">#572A14</color>
     <color name="dark_soundcloud_accent_color">#FFFFFF</color>
 
     <!-- PeerTube -->
-    <color name="light_peertube_primary_color">#ff6f00</color>
-    <color name="light_peertube_accent_color">#000000</color>
+    <color name="light_peertube_primary_color">#E9D5FF</color>
+    <color name="light_peertube_accent_color">#201033</color>
 
-    <color name="dark_peertube_primary_color">#a34700</color>
+    <color name="dark_peertube_primary_color">#352052</color>
     <color name="dark_peertube_accent_color">#FFFFFF</color>
 
-    <!-- media.ccc.de -->
-    <color name="light_media_ccc_primary_color">#9e9e9e</color>
-    <color name="light_media_ccc_accent_color">#000000</color>
+    <!-- MediaCCC -->
+    <color name="light_media_ccc_primary_color">#DFE7FF</color>
+    <color name="light_media_ccc_accent_color">#101828</color>
 
-    <color name="dark_media_ccc_primary_color">#878787</color>
+    <color name="dark_media_ccc_primary_color">#202941</color>
     <color name="dark_media_ccc_accent_color">#FFFFFF</color>
 
     <!-- Bandcamp -->
-    <color name="light_bandcamp_primary_color">#17a0c4</color>
-    <color name="light_bandcamp_accent_color">#000000</color>
+    <color name="light_bandcamp_primary_color">#CFFAFE</color>
+    <color name="light_bandcamp_accent_color">#082F38</color>
 
-    <color name="dark_bandcamp_primary_color">#1383a1</color>
+    <color name="dark_bandcamp_primary_color">#103744</color>
     <color name="dark_bandcamp_accent_color">#FFFFFF</color>
 
 </resources>
